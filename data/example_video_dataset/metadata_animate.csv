@@ -1,0 +1,2 @@
+video,prompt,animate_pose_video,animate_face_video
+animate/animate_output.mp4,"视频中的人在做动作",animate/animate_pose_video.mp4,animate/animate_face_video.mp4
