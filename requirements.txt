@@ -13,3 +13,6 @@ pynvml
 pandas
 accelerate
 peft
+lpips
+scikit-image
+matplotlib
