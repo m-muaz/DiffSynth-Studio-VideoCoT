@@ -1,0 +1,1 @@
+{"default": {"features": {"video": {"_type": "Value"}, "prompt": {"_type": "Value"}, "maze_size": {"_type": "Value"}}, "splits": {"train": {"name": "train", "dataset_name": "maze_video_dataset"}, "test": {"name": "test", "dataset_name": "maze_video_dataset"}}}}
